@@ -14,9 +14,31 @@ Pitanja:
 11. Da li se aplikacija odnosi samo na nove automobile ili i na polovne?
 12. Prilikom postavljanja oglasa za prodaju automobila da li je potrebno navoditi neke dodatne informacije pored osnovnih informacija kao sto su godiste, kilometraza, cijena i slicno?
 13. Da li je omoguceno naknadno modifikovanje vec postavljenih oglasa i da li bi to i na koji nacin trebalo da bude viljivo korisnicima aplikacije?
-14. Da li je neophodno da korisnik aplkikacije ima izradjen racun da bi mogao pristupiti pregledu postojecih oglasa?
+14. Da li je neophodno da korisnik aplikacije ima izradjen racun da bi mogao pristupiti pregledu postojecih oglasa?
 15. Da li je na bilo koji nacin potrebno omoguciti spasavanje pregledanih oglasa od strane logovanog korisnika?
 16. Na koji nacin je prodavac obavjesten da neko zeli kupiti njegov automobil? Da li je dovoljan poziv kupca mimo aplikacije?
 17. Da li je prodavac taj ko uklanja oglas prodatog atomobila?
 18. Da li je potrebno pratiti bilo kakvu statistiku na stranici/aplikaciji?
+19. Da li na neki nacin dozvoljeno isticanje oglasa i na koji nacin se to regulise (dodatno naplacivanje,aktivnost korisnika i sl.)?
+20. Da li je omogucen brojac pregleda oglasa i da li je on vidlji svim korisnicima ?
+21. Da li postoji neki vid ocenjivanja oglasa/prodavca,ako postoji da li je to regulisano ocena od 1 do 5 ili nekim uobicajenim pitanjima o prodavcu/automobilu i da li to vazi i u suprotnom smeru tj.da li prodavac moze da ocenjuje kupce?
+22. Da li je na neki nacin moguce prijaviti oglas/prodavca/kupca?
+23. Da li aplikacija treba da poseduje neke specificke filtere tipa auto za pocetnike(odredjena kubikaza + odredjena masa vozila),odredjena cijena registracije (kubikaza + konjaza + napon(struja,benzin,dizel,hibrid)) i slicno?
+24. Da li aplikacije treba da ima podrsku za eventualne nejasnoce i probleme kupaca ili prodavaca,ako treba na kom nivou ta podrska treba da bude i da li je potrebna unutar same aplikacije ili pomocu broja telefona ?
+25. Treba li kupac da ima listu omiljenih vozila ?
+26. Da li kod kupovine novih automobila kupac moze imati mogucnost samostalnog sastavljanja zeljenog modela?
+27. Da li aplikacije dozvoljava postavljanje nekih drugih motornih vozila (motori,traktori,brodovi...) ili novih/polovnih djelova za automobile?
+28. Treba li prodavac ili kupac oglas modifikovati kao rezervisan ?
+29. Da li aplikacija treba da ima karakteristicni logo?
+30. Da li je moguce ostaviti komentar na oglasu i odgovarati na komentare,ako jeste da li je potrebno brisanje komentara neadekvatnog sadrzaja ?
+31. Da li je potrebno omoguciti da se automobil oglasi pod hitno,akcija ili slicno,ako da da li treba omoguciti neki vremenski limit akcije ?
+
+
+
+
+
+
+
+
+
 
