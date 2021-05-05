@@ -1,0 +1,22 @@
+Napomena: Prilikom odabira teme, originalna tema je modifikovana tako da sada glasi Aplikacija za kupovinu i prodaju automobila. Ova izmjena je odobrena od strane profesora Vedrana.
+
+Pitanja:
+1. Da li je kroz kupovinu i prodaju zamisljeno i postavljenje neke vrste "oglasa" za automobile gdje kupci mogu iste kupiti, tj. prodati? 
+2. Da li je potrebno razlikovati vrste korisnika aplikacije na osnovu pristupnih podataka i ukoliko da, ko ima mogucnost postavljanja oglasa?
+3. Da li je potrebno omoguciti uploadovanje fotografija automobila?
+4. Na koji nacin je regulisana kupovina automobila? Da li je dovoljno da se u tom slucaju samo oglas postavi kao neaktivan (ili da se obrise) ili je potrebno pokriti i sam proces kupovine tj. prodaje? 
+5. Da li je potrebno kreiranje korisnickog profila kao posebne funkcionalnosti? Pod ovom funkcionalnosti se misli na profil koji bi sadrzao osnovne informacije logovanog korisnika. Ukoliko jeste, sta sve taj korisnicki profil treba da sadrzi?
+6. Da li je potrebno omoguciti filtriranje ili sortiranje automobila?
+7. Da li je zvanicna valuta KM i zvanicni jezik aplikacije bosanski?
+8. Kako je zamisljeno grupisanje automobila, tj. podjela po kategorijama?
+9. Da li je regija koju aplikacija pokriva Bosna i Hercegovina? Ukoliko nije, na koji nacin je zamiljena kupoprodaja automobila van zemlje?
+10. Da li je neophodno omoguciti bilo koji nacin komunikacije izmedju kupca i prodavaca automobila ili je dovoljno da prodavac ostavi svoj kontakt telefon u oglasu?
+11. Da li se aplikacija odnosi samo na nove automobile ili i na polovne?
+12. Prilikom postavljanja oglasa za prodaju automobila da li je potrebno navoditi neke dodatne informacije pored osnovnih informacija kao sto su godiste, kilometraza, cijena i slicno?
+13. Da li je omoguceno naknadno modifikovanje vec postavljenih oglasa i da li bi to i na koji nacin trebalo da bude viljivo korisnicima aplikacije?
+14. Da li je neophodno da korisnik aplkikacije ima izradjen racun da bi mogao pristupiti pregledu postojecih oglasa?
+15. Da li je na bilo koji nacin potrebno omoguciti spasavanje pregledanih oglasa od strane logovanog korisnika?
+16. Na koji nacin je prodavac obavjesten da neko zeli kupiti njegov automobil? Da li je dovoljan poziv kupca mimo aplikacije?
+17. Da li je prodavac taj ko uklanja oglas prodatog atomobila?
+18. Da li je potrebno pratiti bilo kakvu statistiku na stranici/aplikaciji?
+
