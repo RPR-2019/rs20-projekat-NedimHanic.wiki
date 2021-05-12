@@ -34,7 +34,38 @@ Pitanja:
 31. Da li je potrebno omoguciti da se automobil oglasi pod hitno,akcija ili slicno,ako da da li treba omoguciti neki vremenski limit akcije ?
 
 
-
+Odgovori: 
+1. Da.
+2. Ne.
+3. Da.
+4. Označi se kao završen.
+5. Da. Profil treba sadržavati ime, prezime, datum rođenja, mjesto prebivališta, slika.
+6. Da.
+7. Da.
+8. Grupisanje automobila treba da bude približno kao što je to na olx.ba
+9. Samo BiH
+10. Napraviti da se može poslati poruka korisniku.
+11. I na nove, i na polovne.
+12. Treba da bude kao na olx.ba
+13. Da. Ne.
+14. Ne.
+15. Da.
+16. Potrebno je poslati zahtjev za kupovinu. 
+17. Nema uklanjanja.
+18. Da. Statistika o prodatim autima korisnika. Statistika o kupljenim autima korisnika. 
+19. Ne.
+20. Da.
+21. Da. Ostavljanja komentara na zahtjevu za kupovinu.
+22. Da. 
+23. Filteri slični kao na olx.ba, ne treba ništa dodatno.
+24. Aplikacija treba da ima sekciju gdje imaju upute za korištenje aplikacije.
+25. Da.
+26. Ne.
+27. Ne.
+28. Ne.
+29. Ne.
+30. Ne.
+31. Ne.
 
 
 
